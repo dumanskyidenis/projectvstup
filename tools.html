@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="uk" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Інструменти - UI/UX Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">UI/UX Hub</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Головна</a></li>
+                <li><a href="what-is-uiux.html">Що таке UI/UX?</a></li>
+                <li><a href="examples.html">Приклади</a></li>
+                <li class="dropdown-toggle">
+                    <a href="principles.html">Ресурси <i class="fas fa-caret-down"></i></a>
+                    <ul class="dropdown">
+                        <li><a href="principles.html">Принципи Дизайну</a></li>
+                        <li><a href="principles.html#laws">Закони Дизайну</a></li>
+                        <li><a href="history.html">Історія UI/UX</a></li>
+                    </ul>
+                </li>
+                <li><a href="tools.html" class="active">Інструменти</a></li>
+                <li><a href="jobs.html">Вакансії</a></li>
+            </ul>
+            <div class="theme-switch-wrapper">
+                <label class="theme-switch" for="theme-toggle-checkbox">
+                    <input type="checkbox" id="theme-toggle-checkbox" />
+                    <span class="slider"></span>
+                </label>
+            </div>
+            <div class="burger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="info-section">
+            <h1 class="page-title">Інструменти для UI/UX</h1>
+            <p>Натисніть на панель інструменту, щоб перейти на офіційний сайт інструменту.</p>
+        </section>
+
+        <section class="info-section fade-in">
+            <h2>Дизайн та Прототипування</h2>
+            <p>Основні інструменти для створення макетів.</p>
+            
+            <div class="tools-grid">
+                <a href="https://www.figma.com/" target="_blank" class="tool-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Figma-logo.svg" alt="Figma Logo" class="tool-logo">
+                    <h3>Figma</h3>
+                    <p>Найпопулярніший інструмент. Працює в браузері, ідеальний для командної роботи.</p>
+                </a>
+
+                <a href="https://www.sketch.com/" target="_blank" class="tool-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Sketch_Logo.svg/1200px-Sketch_Logo.svg.png" alt="Sketch Logo" class="tool-logo">
+                    <h3>Sketch</h3>
+                    <p>Стандарт індустрії для macOS. Потужний нативний додаток для професіоналів.</p>
+                </a>
+
+                <a href="https://helpx.adobe.com/support/xd.html" target="_blank" class="tool-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Adobe_XD_CC_icon.svg/1200px-Adobe_XD_CC_icon.svg.png" alt="Adobe XD Logo" class="tool-logo">
+                    <h3>Adobe XD</h3>
+                    <p>Частина екосистеми Adobe. Зручна інтеграція з Photoshop та Illustrator.</p>
+                </a>
+            </div>
+        </section>
+
+        <section class="info-section fade-in">
+            <h2>Додаткові Інструменти</h2>
+            <p>Для воркшопів, анімації та документації.</p>
+            
+            <div class="tools-grid">
+                <a href="https://miro.com/" target="_blank" class="tool-card">
+                    <img src="https://cdn.worldvectorlogo.com/logos/miro-2.svg" alt="Miro Logo" class="tool-logo">
+                    <h3>Miro</h3>
+                    <p>Безмежна онлайн-дошка для брейнштормінгу та побудови схем (User Flow).</p>
+                </a>
+
+                <a href="https://www.figma.com/figjam/" target="_blank" class="tool-card">
+                    <img src="https://media.tekpon.com/2024/07/FigJam-logo.webp" alt="FigJam Logo" class="tool-logo">
+                    <h3>FigJam</h3>
+                    <p>Інструмент від Figma для командних обговорень та швидких начерків.</p>
+                </a>
+
+                <a href="https://proto.io/" target="_blank" class="tool-card">
+                    <img src="https://cdn.freebiesupply.com/logos/large/2x/proto-io-logo-png-transparent.png" alt="Proto.io Logo" class="tool-logo">
+                    <h3>Proto.io</h3>
+                    <p>Створення високоточних прототипів без написання коду.</p>
+                </a>
+
+                <a href="https://www.framer.com/" target="_blank" class="tool-card">
+                    <img src="https://framerusercontent.com/assets/MadJ73ykiBPmXMK5j0iTVYDPACI.png" alt="Framer Logo" class="tool-logo">
+                    <h3>Framer</h3>
+                    <p>Інструмент, що дозволяє створювати сайти та реалістичні інтерактивні дизайни.</p>
+                </a>
+
+                <a href="https://www.notion.so/" target="_blank" class="tool-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Notion-logo.svg/2048px-Notion-logo.svg.png" alt="Notion Logo" class="tool-logo">
+                    <h3>Notion</h3>
+                    <p>Універсальний простір для документації, дизайн-систем та ведення завдань.</p>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <a id="scrollTopBtn" title="Нагору"><i class="fas fa-arrow-up"></i></a>
+        
+        <div class="footer-content">
+            <div class="footer-sources">
+                <h4>Використані джерела:</h4>
+                <div class="sources-links">
+                    <a href="https://gemini.google.com/" target="_blank">Gemini</a>
+                    <a href="https://www.wikipedia.org/" target="_blank">Wikipedia</a>
+                    <a href="https://www.work.ua/" target="_blank">Work.ua</a>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2025 UI/UX Hub. Студент 3КН-25б Думанський Денис. Всі права захищено.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
